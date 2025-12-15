@@ -9,7 +9,6 @@ const images = ref([])
 const url = ref('')
 const viewerIndex = ref(-1)
 const viewerVisible = ref(false)
-const STORAGE_KEY = 'gallery-images'
 
 log.info('initialized', { images: images.value.length })
 
